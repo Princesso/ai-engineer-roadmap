@@ -24,3 +24,20 @@ By the end of this stage you should be able to:
 | **Context engineering** | what to include, ordering, compression, long-context trade-offs |
 | **Reasoning models** | when to let the model think and when to keep prompts short |
 | **Process** | prompt versioning, regression tests, A/B comparisons |
+
+## 📚 Resources
+
+Free resources come first. Paid ones are marked; many have free audit options or companion material. Time estimates are rough guides for a focused learner.
+
+| # | Resource | Type | Cost | Time | Why it is here |
+|---|---|---|---|---|---|
+| 1 | [Prompt Engineering Guide (DAIR.AI)](https://www.promptingguide.ai/) | Guide | Free | 6 h | Comprehensive, community-maintained techniques and papers. |
+| 2 | [Claude prompt engineering overview (Anthropic)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | Docs | Free | 3 h | Vendor guide with techniques that transfer to every model. |
+| 3 | [Prompt Engineering Interactive Tutorial (Anthropic)](https://github.com/anthropics/prompt-eng-interactive-tutorial) | Interactive | Free | 5 h | Nine hands-on chapters with exercises. |
+| 4 | [OpenAI prompt engineering guide](https://developers.openai.com/api/docs/guides/prompt-engineering) | Docs | Free | 2 h | Official strategies, including for reasoning models. |
+| 5 | [Gemini API prompt design strategies (Google)](https://aistudio.google.com/docs/prompting-strategies) | Docs | Free | 1 h | Concise, example-driven prompting guidance. |
+| 6 | [Effective context engineering for AI agents (Anthropic)](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) | Article | Free | 0.5 h | Why context, not just the prompt, is what you engineer. |
+| 7 | [ChatGPT Prompt Engineering for Developers (DeepLearning.AI)](https://www.deeplearning.ai/courses/chatgpt-prompt-eng) | Course | Free | 1.5 h | Short classic course on prompting through the API. |
+| 8 | [Learn Prompting](https://learnprompting.org/) | Course | Freemium | 5 h | Beginner-friendly open prompting curriculum. |
+
+**Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
