@@ -25,3 +25,24 @@ By the end of this stage you should be able to:
 | **Retrieval quality** | BM25 and hybrid search, reranking, query rewriting, contextual retrieval |
 | **Advanced patterns** | agentic RAG, GraphRAG, multimodal RAG, when long context replaces RAG |
 | **Evaluation** | recall@k, MRR, faithfulness, answer relevance, golden datasets |
+
+## 📚 Resources
+
+Free resources come first. Paid ones are marked; many have free audit options or companion material. Time estimates are rough guides for a focused learner.
+
+| # | Resource | Type | Cost | Time | Why it is here |
+|---|---|---|---|---|---|
+| 1 | [Contextual Retrieval (Anthropic)](https://www.anthropic.com/research/contextual-retrieval) | Article | Free | 0.5 h | Measured gains from contextual embeddings, BM25 and reranking. |
+| 2 | [Retrieval-Augmented Generation for Large Language Models: A Survey](https://arxiv.org/abs/2312.10997) | Paper | Free | 3 h | Map of naive, advanced and modular RAG. |
+| 3 | [LLM Zoomcamp (DataTalks.Club)](https://github.com/DataTalksClub/llm-zoomcamp) | Course | Free | 40 h | Build, evaluate and monitor a RAG app end to end. |
+| 4 | [Pinecone Learn](https://www.pinecone.io/learn/) | Articles | Free | Ongoing | Clear explainers on embeddings, chunking, hybrid search and rerankers. |
+| 5 | [Sentence Transformers documentation](https://sbert.net/) | Docs | Free | 3 h | Embeddings and rerankers you can run yourself. |
+| 6 | [MTEB Leaderboard](https://huggingface.co/spaces/mteb/leaderboard) | Tool | Free | 0.5 h | Compare embedding models on standard benchmarks. |
+| 7 | [pgvector](https://github.com/pgvector/pgvector) | Tool | Free | 2 h | Vector search inside Postgres - often all you need. |
+| 8 | [Qdrant documentation](https://qdrant.tech/documentation/) | Docs | Free | 3 h | Open-source vector database with filtering and hybrid search. |
+| 9 | [Chroma documentation](https://docs.trychroma.com/) | Docs | Free | 1 h | The simplest vector store for prototypes. |
+| 10 | [LlamaIndex documentation](https://developers.llamaindex.ai/python/framework/) | Docs | Free | 5 h | Data connectors, indexing and query engines for RAG. |
+| 11 | [Hybrid Search Explained (Weaviate)](https://weaviate.io/blog/hybrid-search-explained) | Article | Free | 0.5 h | Why combining keyword and vector search wins. |
+| 12 | [Retrieval Augmented Generation (RAG) course (DeepLearning.AI)](https://www.coursera.org/learn/retrieval-augmented-generation-rag) | Course | Paid (audit free) | 20 h | Structured RAG course covering retrieval, vector DBs and evaluation. |
+
+**Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
