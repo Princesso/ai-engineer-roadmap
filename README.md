@@ -73,3 +73,33 @@ flowchart TD
 | 13 | 🛡️ [Security, Safety and Responsible AI](stages/13-security-and-responsible-ai.md) | Production and Specialisation | 1-2 weeks | 11 | Threat-model your Stage 09 agent against the OWASP LLM Top 10 and fix the top risks. |
 | 14 | 🖼️ [Multimodal AI: Vision, Audio and Generation](stages/14-multimodal.md) | Production and Specialisation | 2-4 weeks | 10 | A voice assistant that transcribes speech, answers with your RAG app and speaks back. |
 | 15 | 💼 [Portfolio, Career and Interviews](stages/15-portfolio-and-career.md) | Get Hired and Keep Growing | Ongoing | 12 | Capstone: a production-grade AI product for a real user group, with RAG or agents, evals, monitoring and a cost analysis. |
+
+## 🛤️ Choose your track
+
+You do not have to do every stage in order. Pick the track that matches where you are today:
+
+| Your background | Suggested route | Rough duration |
+|---|---|---|
+| **New to programming** | Every stage in order, 01 to 15. Do every Core project. | 9-15 months part-time |
+| **Software engineer** (fast track) | Skim 01, do the essentials of 02-04 (Karpathy's Zero to Hero is enough to start), then go deep on 05-13 and finish with 15. | 4-6 months part-time |
+| **Data scientist / ML engineer** | Skip 01-04, start at 05, spend extra time on 08, 09, 11 and 12. | 2-4 months part-time |
+| **Just need to ship an LLM feature at work** | 05 → 06 → 07 → 08 → 11 → 13, then come back for the rest. | 4-8 weeks |
+
+Across all stages, the estimates add up to roughly **510-850 hours** of focused study and building, plus ongoing career work. Part-time at 8-10 hours a week, that is around 9-15 months.
+
+## 📖 How to use this roadmap
+
+1. **Star and fork** the repository so you have your own copy to track progress in.
+2. **Open the stage** that matches your track and read the goals and key concepts first, so you know what to look for.
+3. **Learn from one or two resources, not all of them.** The tables are ordered with the recommended starting points first; the rest are there for depth or a different style.
+4. **Build the Core project** for each stage before moving on. Projects are designed to compound: the API from Stage 01 becomes the RAG app in Stage 08, which you evaluate in Stage 11 and deploy in Stage 12.
+5. **Tick the checklist** in your fork. If you cannot honestly tick an item, revisit that part.
+6. **Learn in public.** Share what you build and write short notes about what surprised you. That becomes your portfolio (Stage 15).
+
+### Resource legend
+
+| Column | Meaning |
+|---|---|
+| **Type** | Course, Book, Docs, Video, Article, Paper, Interactive, Tool, Library, Repo, Guide, and so on |
+| **Cost** | **Free**, **Free tier** / **Freemium** (useful without paying), **Paid (audit free)** (content free to audit, certificate paid) or **Paid** |
+| **Time** | Rough time for a focused learner to get the value out of it. "Ongoing" means a reference or community you keep coming back to |
