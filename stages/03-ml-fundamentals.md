@@ -41,3 +41,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 8 | [Hands-On Machine Learning with Scikit-Learn and PyTorch (Géron)](https://www.oreilly.com/library/view/hands-on-machine-learning/9798341607972/) | Book | Paid | 60 h | Code-first bestseller covering classic ML through deep learning. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Predict house prices or Titanic survival on Kaggle with a clean scikit-learn pipeline. |
+| **Core** | Build a spam or support-ticket classifier, choose a metric that matches the business cost, and write up the error analysis. |
+| **Stretch** | Serve your classifier behind your Stage 01 FastAPI service and add a simple monitoring log. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I always compare against a simple baseline
+- [ ] I can explain why my test set never touches training
+- [ ] I can choose a metric for a given business problem
+- [ ] I can read a confusion matrix and decide what to fix next
+
+---
+
+[⬅ Stage 02: Maths for Machine Learning](02-maths.md) · [🗺️ Roadmap](../README.md) · [Stage 04: Deep Learning and Neural Networks ➡](04-deep-learning.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
