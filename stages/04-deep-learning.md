@@ -41,3 +41,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 8 | [Deep Learning Specialization (DeepLearning.AI)](https://www.coursera.org/specializations/deep-learning) | Course | Paid (audit free) | 80 h | Structured classic covering CNNs, sequence models and tuning. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Follow micrograd: build a tiny autograd engine and train an MLP on it. |
+| **Core** | Train an image classifier with transfer learning and publish it as a Gradio demo on Hugging Face Spaces. |
+| **Stretch** | Reproduce makemore: a character-level language model that generates names. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I can write a PyTorch training loop from memory
+- [ ] I can explain backpropagation to a friend
+- [ ] I know what to try when the loss does not go down
+- [ ] I have trained a model on a GPU and shared a demo
+
+---
+
+[⬅ Stage 03: Machine Learning Fundamentals](03-ml-fundamentals.md) · [🗺️ Roadmap](../README.md) · [Stage 05: LLM Fundamentals and Transformers ➡](05-llm-fundamentals.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
