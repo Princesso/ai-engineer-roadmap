@@ -24,3 +24,20 @@ By the end of this stage you should be able to:
 | **Probability** | random variables, distributions (Bernoulli, Gaussian, categorical), conditional probability, Bayes |
 | **Statistics** | mean, variance, confidence intervals, A/B tests, sampling bias |
 | **Information theory** | entropy, cross-entropy, KL divergence (the losses LLMs are trained on) |
+
+## 📚 Resources
+
+Free resources come first. Paid ones are marked; many have free audit options or companion material. Time estimates are rough guides for a focused learner.
+
+| # | Resource | Type | Cost | Time | Why it is here |
+|---|---|---|---|---|---|
+| 1 | [Essence of Linear Algebra (3Blue1Brown)](https://www.3blue1brown.com/topics/linear-algebra) | Video | Free | 4 h | Builds geometric intuition for vectors, matrices and transformations. |
+| 2 | [Essence of Calculus (3Blue1Brown)](https://www.3blue1brown.com/topics/calculus) | Video | Free | 3 h | Derivatives and the chain rule, visually. |
+| 3 | [Mathematics for Machine Learning (Deisenroth, Faisal, Ong)](https://mml-book.github.io/) | Book | Free PDF | 40 h | The standard maths reference for ML, free from the authors. |
+| 4 | [Khan Academy: Statistics and probability](https://www.khanacademy.org/math/statistics-probability) | Course | Free | 20 h | Fill probability and statistics gaps at your own pace. |
+| 5 | [Seeing Theory (Brown University)](https://seeing-theory.brown.edu/) | Interactive | Free | 2 h | Beautiful interactive probability and statistics visualisations. |
+| 6 | [StatQuest with Josh Starmer](https://www.youtube.com/@statquest) | Video | Free | Ongoing | Clear, short explanations of stats and ML concepts. |
+| 7 | [Immersive Linear Algebra](https://immersivemath.com/ila/index.html) | Book | Free | 10 h | Linear algebra textbook with interactive figures. |
+| 8 | [Mathematics for Machine Learning and Data Science (DeepLearning.AI)](https://www.coursera.org/specializations/mathematics-for-machine-learning-and-data-science) | Course | Paid (audit free) | 40 h | Structured, code-first maths with Python labs. |
+
+**Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
