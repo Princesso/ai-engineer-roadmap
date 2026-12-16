@@ -48,3 +48,29 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 13 | [Real Python](https://realpython.com/) | Tutorials | Freemium | Ongoing | Deep, well-edited tutorials on almost every Python topic. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | CLI expense tracker: a typed Python CLI that reads and writes CSV, with pytest tests. |
+| **Core** | Notes API: a FastAPI service with CRUD endpoints, SQLite storage, tests and a Dockerfile. |
+| **Stretch** | Add GitHub Actions CI that lints, tests and builds the image on every pull request. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I can create a project with uv, add dependencies and run it in a virtual environment
+- [ ] I use git branches and pull requests without fear
+- [ ] I write tests before or alongside my code
+- [ ] I can build and run a FastAPI service inside Docker
+- [ ] I can explore a dataset with pandas and explain what I found
+
+---
+
+[🗺️ Roadmap](../README.md) · [Stage 02: Maths for Machine Learning ➡](02-maths.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
