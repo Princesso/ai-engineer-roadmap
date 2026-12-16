@@ -1,0 +1,83 @@
+name: Suggest a resource
+description: Recommend a course, book, article, video or tool for a stage of the roadmap.
+title: "[Resource]: "
+labels: ["resource-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the roadmap! Please check the [resource criteria](https://github.com/Princesso/ai-engineer-roadmap/blob/main/CONTRIBUTING.md#what-makes-a-good-resource) first.
+  - type: input
+    id: title
+    attributes:
+      label: Resource title and author
+      placeholder: "The Illustrated Transformer (Jay Alammar)"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: The canonical URL, with no tracking or affiliate parameters.
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Which stage?
+      options:
+        - 01 Programming and Software Engineering Foundations
+        - 02 Maths for Machine Learning
+        - 03 Machine Learning Fundamentals
+        - 04 Deep Learning and Neural Networks
+        - 05 LLM Fundamentals and Transformers
+        - 06 Prompt and Context Engineering
+        - 07 LLM APIs, SDKs and Structured Outputs
+        - 08 Retrieval-Augmented Generation and Vector Databases
+        - 09 Agents, Tool Use and the Model Context Protocol
+        - 10 Fine-Tuning and Model Adaptation
+        - 11 Evaluation and Observability
+        - 12 LLMOps - Deployment, Inference and Cost
+        - 13 Security, Safety and Responsible AI
+        - 14 Multimodal AI - Vision, Audio and Generation
+        - 15 Portfolio, Career and Interviews
+        - A new stage (explain below)
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Course, Book, Docs, Video, Article, Paper, Interactive, Tutorial, Tool, Library, Repo, Guide, Podcast, Newsletter, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: cost
+    attributes:
+      label: Cost
+      options: [Free, Free tier / Freemium, Paid (audit free), Paid]
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: Rough time to complete
+      placeholder: "e.g. 2 h, 30 h, Ongoing"
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should it be included?
+      description: What makes it better than, or different from, the resources already in that stage? Would it replace one?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I checked that this resource is not already in the roadmap.
+          required: true
+        - label: The link loads and is not an affiliate or tracking link.
+          required: true
+        - label: I am not the author, or I have said so above.
