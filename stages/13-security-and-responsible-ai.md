@@ -45,3 +45,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 11 | [NeMo Guardrails (NVIDIA)](https://github.com/NVIDIA-NeMo/Guardrails) | Library | Free | 2 h | Programmable input, output and dialogue rails. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Play Gandalf to the final level and write up which techniques worked and why. |
+| **Core** | Threat-model your Stage 09 agent against the OWASP LLM Top 10 and fix the top risks. |
+| **Stretch** | Run garak or promptfoo red teaming against your app in CI and publish the report. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I can explain indirect prompt injection with an example
+- [ ] My agents use least-privilege tools
+- [ ] I have red-teamed one of my own apps
+- [ ] I know which regulations apply where my users live
+
+---
+
+[⬅ Stage 12: LLMOps: Deployment, Inference and Cost](12-llmops-and-deployment.md) · [🗺️ Roadmap](../README.md) · [Stage 14: Multimodal AI: Vision, Audio and Generation ➡](14-multimodal.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
