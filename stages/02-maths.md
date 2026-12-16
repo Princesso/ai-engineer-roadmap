@@ -41,3 +41,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 8 | [Mathematics for Machine Learning and Data Science (DeepLearning.AI)](https://www.coursera.org/specializations/mathematics-for-machine-learning-and-data-science) | Course | Paid (audit free) | 40 h | Structured, code-first maths with Python labs. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Implement cosine similarity and matrix multiplication in pure Python, then compare with NumPy. |
+| **Core** | Implement gradient descent from scratch to fit a line, and plot the loss going down. |
+| **Stretch** | Write a notebook that explains softmax and cross-entropy with worked numerical examples. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I can explain cosine similarity and why it is used for embeddings
+- [ ] I can compute a gradient by hand for a simple function
+- [ ] I understand what softmax and cross-entropy do
+- [ ] I can tell whether a difference between two eval scores is likely to be noise
+
+---
+
+[⬅ Stage 01: Programming and Software Engineering Foundations](01-foundations.md) · [🗺️ Roadmap](../README.md) · [Stage 03: Machine Learning Fundamentals ➡](03-ml-fundamentals.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
