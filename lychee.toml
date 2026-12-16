@@ -1,0 +1,16 @@
+# Link checker configuration (https://lychee.cli.rs)
+max_concurrency = 8
+max_retries = 3
+retry_wait_time = 5
+timeout = 30
+user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+# 429 = rate limited; the page exists.
+accept = ["200..=299", "429"]
+exclude_path = [".github"]
+exclude = [
+  # Publisher pages that block automated checkers but work in a browser. Check these by hand.
+  "^https://www\\.oreilly\\.com/",
+  # Placeholder in the contributing guide and stage template.
+  "^https://canonical-url",
+  "^https://url$",
+]
