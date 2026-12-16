@@ -41,7 +41,7 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 8 | [Tiktokenizer](https://tiktokenizer.vercel.app/) | Tool | Free | 0.5 h | See exactly how text becomes tokens. |
 | 9 | [LLMs-from-scratch (Sebastian Raschka)](https://github.com/rasbt/LLMs-from-scratch) | Repo | Free | 30 h | Code for building, pretraining and fine-tuning a GPT-like model. |
 | 10 | [LLM Course (Maxime Labonne)](https://github.com/mlabonne/llm-course) | Repo | Free | Ongoing | Roadmaps and Colab notebooks for LLM science and engineering. |
-| 11 | [Stanford CS336: Language Modeling from Scratch](https://stanford-cs336.github.io/) | Course | Free | 100 h | Advanced: build every piece of an LLM yourself. |
+| 11 | [Stanford CS336: Language Modeling from Scratch](https://cs336.stanford.edu/) | Course | Free | 100 h | Advanced: build every piece of an LLM yourself. |
 | 12 | [Build a Large Language Model (From Scratch) (Raschka)](https://www.manning.com/books/build-a-large-language-model-from-scratch) | Book | Paid | 30 h | The companion book to the repo above. |
 | 13 | [Hands-On Large Language Models (Alammar and Grootendorst)](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/) | Book | Paid | 25 h | Highly visual, practical tour of LLM usage and internals. |
 
