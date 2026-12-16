@@ -43,3 +43,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 10 | [Pipecat](https://docs.pipecat.ai/) | Library | Free | 3 h | Open-source framework for real-time voice and multimodal agents. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Receipt reader: extract structured data from photos of receipts with a VLM. |
+| **Core** | A voice assistant that transcribes speech, answers with your RAG app and speaks back. |
+| **Stretch** | Multimodal search over a photo collection using CLIP-style embeddings. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I have built an app that takes image input
+- [ ] I understand the latency budget of a voice agent
+- [ ] I can explain how CLIP connects images and text
+- [ ] I can parse a complex PDF with tables and images
+
+---
+
+[⬅ Stage 13: Security, Safety and Responsible AI](13-security-and-responsible-ai.md) · [🗺️ Roadmap](../README.md) · [Stage 15: Portfolio, Career and Interviews ➡](15-portfolio-and-career.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
