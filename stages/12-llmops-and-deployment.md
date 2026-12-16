@@ -47,3 +47,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 13 | [Designing Machine Learning Systems (Chip Huyen)](https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/) | Book | Paid | 25 h | Classic on data, features, deployment and monitoring. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Deploy your RAG app to a cloud host with CI/CD, secrets management and uptime monitoring. |
+| **Core** | Serve an open model with vLLM, load-test it, and report time to first token and tokens per second. |
+| **Stretch** | Add a gateway with caching, fallback providers and per-user rate limits, and show the cost savings. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I can estimate monthly cost before launching
+- [ ] I know the main levers for latency and cost
+- [ ] I have served an open model myself
+- [ ] My deployment has monitoring, alerts and a rollback plan
+
+---
+
+[⬅ Stage 11: Evaluation and Observability](11-evaluation-and-observability.md) · [🗺️ Roadmap](../README.md) · [Stage 13: Security, Safety and Responsible AI ➡](13-security-and-responsible-ai.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
