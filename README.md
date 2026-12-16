@@ -4,6 +4,7 @@
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Stages](https://img.shields.io/badge/stages-15-blue.svg)](#-the-stages)
 [![Resources](https://img.shields.io/badge/resources-163-blueviolet.svg)](#-the-stages)
+[![Link check](https://github.com/Princesso/ai-engineer-roadmap/actions/workflows/link-check.yml/badge.svg)](https://github.com/Princesso/ai-engineer-roadmap/actions/workflows/link-check.yml)
 
 A free, open and community-maintained learning path for becoming an **AI Engineer**: someone who builds reliable, useful products on top of foundation models.
 
