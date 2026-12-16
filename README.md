@@ -12,6 +12,8 @@ It takes you through **15 stages**, from your first line of Python to shipping, 
 
 > **Why another roadmap?** Most lists either drown you in hundreds of links or stop at "call an API". This one is deliberately opinionated: a small number of excellent, current resources per stage, free first, with projects that build on each other into a real portfolio, and a strong focus on the skills that matter in production: evaluation, observability, cost and security. Every link is checked automatically every week.
 
+If this roadmap helps you, please ⭐ star it so other learners can find it.
+
 ## 👥 Who this is for
 
 - **Complete beginners** who want a structured path into AI engineering, starting from programming basics.
