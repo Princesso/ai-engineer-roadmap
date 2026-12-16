@@ -53,3 +53,23 @@ flowchart TD
     end
     S01 --> S02 --> S03 --> S04 --> S05 --> S06 --> S07 --> S08 --> S09 --> S10 --> S11 --> S12 --> S13 --> S14 --> S15
 ```
+
+## 📍 The stages
+
+| # | Stage | Phase | Time | Resources | What you will build |
+|---|---|---|---|---|---|
+| 01 | 🐍 [Programming and Software Engineering Foundations](stages/01-foundations.md) | Foundations | 4-8 weeks | 13 | Notes API: a FastAPI service with CRUD endpoints, SQLite storage, tests and a Dockerfile. |
+| 02 | 📐 [Maths for Machine Learning](stages/02-maths.md) | Foundations | 3-6 weeks | 8 | Implement gradient descent from scratch to fit a line, and plot the loss going down. |
+| 03 | 📊 [Machine Learning Fundamentals](stages/03-ml-fundamentals.md) | Foundations | 4-6 weeks | 8 | Build a spam or support-ticket classifier, choose a metric that matches the business cost, and write up the error analysis. |
+| 04 | 🧠 [Deep Learning and Neural Networks](stages/04-deep-learning.md) | Foundations | 4-8 weeks | 8 | Train an image classifier with transfer learning and publish it as a Gradio demo on Hugging Face Spaces. |
+| 05 | 🔤 [LLM Fundamentals and Transformers](stages/05-llm-fundamentals.md) | Building with LLMs | 3-5 weeks | 13 | Follow 'Let's build GPT' and train a tiny transformer on a text corpus of your choice. |
+| 06 | ✍️ [Prompt and Context Engineering](stages/06-prompt-engineering.md) | Building with LLMs | 1-2 weeks | 8 | Create a prompt library with versioned prompts and a small test harness that scores each version. |
+| 07 | 🔌 [LLM APIs, SDKs and Structured Outputs](stages/07-apis-and-sdks.md) | Building with LLMs | 2-3 weeks | 12 | An invoice or CV parser that returns validated Pydantic objects, with retries and cost logging. |
+| 08 | 📚 [Retrieval-Augmented Generation and Vector Databases](stages/08-rag.md) | Building with LLMs | 3-4 weeks | 12 | Docs assistant for an open-source project with hybrid search, reranking and a 50-question evaluation set. |
+| 09 | 🤖 [Agents, Tool Use and the Model Context Protocol](stages/09-agents-and-mcp.md) | Building with LLMs | 3-4 weeks | 13 | An MCP server that exposes a real API you use (for example GitHub issues or your calendar) and use it from an MCP client. |
+| 10 | 🎛️ [Fine-Tuning and Model Adaptation](stages/10-fine-tuning.md) | Production and Specialisation | 2-4 weeks | 10 | Distil a large model into a small one for a narrow task (for example classification of support tickets) and compare cost and accuracy. |
+| 11 | 🧪 [Evaluation and Observability](stages/11-evaluation-and-observability.md) | Production and Specialisation | 2-3 weeks | 12 | Instrument your RAG app with Langfuse or Phoenix, review 100 traces, and fix the top three failure modes. |
+| 12 | 🚀 [LLMOps: Deployment, Inference and Cost](stages/12-llmops-and-deployment.md) | Production and Specialisation | 3-4 weeks | 13 | Serve an open model with vLLM, load-test it, and report time to first token and tokens per second. |
+| 13 | 🛡️ [Security, Safety and Responsible AI](stages/13-security-and-responsible-ai.md) | Production and Specialisation | 1-2 weeks | 11 | Threat-model your Stage 09 agent against the OWASP LLM Top 10 and fix the top risks. |
+| 14 | 🖼️ [Multimodal AI: Vision, Audio and Generation](stages/14-multimodal.md) | Production and Specialisation | 2-4 weeks | 10 | A voice assistant that transcribes speech, answers with your RAG app and speaks back. |
+| 15 | 💼 [Portfolio, Career and Interviews](stages/15-portfolio-and-career.md) | Get Hired and Keep Growing | Ongoing | 12 | Capstone: a production-grade AI product for a real user group, with RAG or agents, evals, monitoring and a cost analysis. |
