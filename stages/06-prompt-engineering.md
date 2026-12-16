@@ -41,3 +41,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 8 | [Learn Prompting](https://learnprompting.org/) | Course | Freemium | 5 h | Beginner-friendly open prompting curriculum. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Build a prompt that extracts structured fields from messy emails and test it on 20 examples. |
+| **Core** | Create a prompt library with versioned prompts and a small test harness that scores each version. |
+| **Stretch** | Compare zero-shot, few-shot and chained prompts on the same task and publish the results. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] My prompts have explicit instructions, examples and output formats
+- [ ] I keep a set of test inputs for each important prompt
+- [ ] I can explain the difference between prompt and context engineering
+- [ ] I measure before and after every prompt change
+
+---
+
+[⬅ Stage 05: LLM Fundamentals and Transformers](05-llm-fundamentals.md) · [🗺️ Roadmap](../README.md) · [Stage 07: LLM APIs, SDKs and Structured Outputs ➡](07-apis-and-sdks.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
