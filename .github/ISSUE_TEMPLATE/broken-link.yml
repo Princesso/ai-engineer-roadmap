@@ -1,0 +1,41 @@
+name: Report a broken or outdated link
+description: Let us know about a link that no longer works, has moved, or points to outdated content.
+title: "[Broken link]: "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: The broken or outdated link
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Where is it?
+      description: The stage file or page where you found it.
+      placeholder: "stages/08-rag.md"
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What is wrong?
+      options:
+        - The page does not load (404, error, domain gone)
+        - The page moved (redirects somewhere unexpected)
+        - The content is outdated or no longer recommended
+        - The resource is now paid or behind a sign-up wall
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Suggested replacement (optional)
+      description: A new URL for the same resource, or a better alternative.
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else?
