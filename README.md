@@ -103,3 +103,34 @@ Across all stages, the estimates add up to roughly **510-850 hours** of focused 
 | **Type** | Course, Book, Docs, Video, Article, Paper, Interactive, Tool, Library, Repo, Guide, and so on |
 | **Cost** | **Free**, **Free tier** / **Freemium** (useful without paying), **Paid (audit free)** (content free to audit, certificate paid) or **Paid** |
 | **Time** | Rough time for a focused learner to get the value out of it. "Ongoing" means a reference or community you keep coming back to |
+
+## 🤝 Contributing
+
+This roadmap is meant to be kept alive by the community. You can help by:
+
+- **Suggesting a resource** with the [suggest a resource](https://github.com/Princesso/ai-engineer-roadmap/issues/new?template=suggest-resource.yml) issue form.
+- **Reporting a broken or outdated link** with the [broken link](https://github.com/Princesso/ai-engineer-roadmap/issues/new?template=broken-link.yml) form.
+- **Opening a pull request** that improves a stage, swaps a weaker resource for a better one, or adds a project idea.
+- **Translating** a stage, or sharing your finished projects in the Discussions.
+
+Please read the [contributing guide](CONTRIBUTING.md) for the resource criteria and table format, and the [code of conduct](CODE_OF_CONDUCT.md). New to a term? See the [glossary](GLOSSARY.md).
+
+## 🙏 Inspiration and credits
+
+This roadmap was designed after studying some of the most popular learning paths on GitHub and the web. If you want more depth or a different angle, they are excellent:
+
+- [mlabonne/llm-course](https://github.com/mlabonne/llm-course): roadmaps and notebooks for LLM scientists and engineers.
+- [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): a large build-it-yourself AI engineering curriculum.
+- [AI Engineer roadmap on roadmap.sh](https://roadmap.sh/ai-engineer): an interactive visual roadmap.
+- [AI Engineering by Chip Huyen](https://github.com/chiphuyen/aie-book): the book and its free companion resources.
+- [ashishps1/learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) and [dipakkr/awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering): broad curated resource lists.
+
+All resources linked here belong to their respective authors. This repository only links to them.
+
+## 📄 License
+
+The content of this repository is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). You are free to share and adapt it, including commercially, as long as you give appropriate credit.
+
+## ✍️ Maintainer
+
+Created and maintained by **Oluebube Princess Egbuna** ([@Princesso](https://github.com/Princesso)), CNCF Ambassador and senior full-stack engineer. If this roadmap helps you, please ⭐ the repository and share it with someone starting their journey.
