@@ -46,3 +46,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 12 | [Retrieval Augmented Generation (RAG) course (DeepLearning.AI)](https://www.coursera.org/learn/retrieval-augmented-generation-rag) | Course | Paid (audit free) | 20 h | Structured RAG course covering retrieval, vector DBs and evaluation. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Chat with your own notes: a local RAG app over a folder of markdown or PDF files with source citations. |
+| **Core** | Docs assistant for an open-source project with hybrid search, reranking and a 50-question evaluation set. |
+| **Stretch** | Compare three chunking strategies and two embedding models, and publish a write-up with metrics. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] My RAG answers cite their sources
+- [ ] I measure retrieval quality separately from answer quality
+- [ ] I know when to use hybrid search and reranking
+- [ ] I can explain why a given question failed
+
+---
+
+[⬅ Stage 07: LLM APIs, SDKs and Structured Outputs](07-apis-and-sdks.md) · [🗺️ Roadmap](../README.md) · [Stage 09: Agents, Tool Use and the Model Context Protocol ➡](09-agents-and-mcp.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
