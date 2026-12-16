@@ -45,3 +45,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 12 | [The Batch (DeepLearning.AI)](https://www.deeplearning.ai/the-batch/) | Newsletter | Free | Ongoing | Weekly AI news with context. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Polish one earlier project: README, architecture diagram, live demo, evals and a short blog post. |
+| **Core** | Capstone: a production-grade AI product for a real user group, with RAG or agents, evals, monitoring and a cost analysis. |
+| **Stretch** | Contribute to an open-source AI project, or give a talk about what you learned building your capstone. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I have at least two public, end-to-end projects with evals
+- [ ] I can walk through an AI system design out loud
+- [ ] I have written publicly about something I built
+- [ ] I have a weekly routine for keeping up
+
+---
+
+[⬅ Stage 14: Multimodal AI: Vision, Audio and Generation](14-multimodal.md) · [🗺️ Roadmap](../README.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
