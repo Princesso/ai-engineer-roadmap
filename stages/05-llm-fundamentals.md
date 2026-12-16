@@ -46,3 +46,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 13 | [Hands-On Large Language Models (Alammar and Grootendorst)](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/) | Book | Paid | 25 h | Highly visual, practical tour of LLM usage and internals. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Use Tiktokenizer and a tokenizer library to compare how three models tokenise the same text, and estimate cost. |
+| **Core** | Follow 'Let's build GPT' and train a tiny transformer on a text corpus of your choice. |
+| **Stretch** | Load a small open model with Hugging Face transformers and implement greedy, top-k and top-p sampling yourself. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I can explain self-attention without hand-waving
+- [ ] I know why a model can be confidently wrong
+- [ ] I can estimate the token cost of a request
+- [ ] I can pick a model for a task and justify the trade-offs
+
+---
+
+[⬅ Stage 04: Deep Learning and Neural Networks](04-deep-learning.md) · [🗺️ Roadmap](../README.md) · [Stage 06: Prompt and Context Engineering ➡](06-prompt-engineering.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
