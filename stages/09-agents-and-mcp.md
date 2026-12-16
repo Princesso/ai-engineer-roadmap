@@ -48,3 +48,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 13 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | Paper | Free | 1.5 h | The pattern behind most tool-using agents. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | A research agent from scratch (no framework) that searches the web, reads pages and writes a cited summary. |
+| **Core** | An MCP server that exposes a real API you use (for example GitHub issues or your calendar) and use it from an MCP client. |
+| **Stretch** | A multi-step agent with human approval for risky actions, full tracing and an evaluation suite of 30 tasks. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I built an agent loop without a framework
+- [ ] I can explain when not to use an agent
+- [ ] I have built and used an MCP server
+- [ ] My agents ask for approval before irreversible actions
+
+---
+
+[⬅ Stage 08: Retrieval-Augmented Generation and Vector Databases](08-rag.md) · [🗺️ Roadmap](../README.md) · [Stage 10: Fine-Tuning and Model Adaptation ➡](10-fine-tuning.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
