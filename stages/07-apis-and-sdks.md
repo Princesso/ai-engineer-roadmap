@@ -46,3 +46,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 12 | [Gradio Quickstart](https://www.gradio.app/guides/quickstart) | Docs | Free | 1 h | Ship a demo UI for your model in minutes. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | A streaming chat CLI that works with a hosted model and a local Ollama model behind one interface. |
+| **Core** | An invoice or CV parser that returns validated Pydantic objects, with retries and cost logging. |
+| **Stretch** | A small web app with streaming responses, user-selectable models and a per-request cost display. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I never hard-code API keys
+- [ ] I can switch providers without rewriting my app
+- [ ] My app survives timeouts and rate limits
+- [ ] I get structured outputs that are validated, not just hoped for
+
+---
+
+[⬅ Stage 06: Prompt and Context Engineering](06-prompt-engineering.md) · [🗺️ Roadmap](../README.md) · [Stage 08: Retrieval-Augmented Generation and Vector Databases ➡](08-rag.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
