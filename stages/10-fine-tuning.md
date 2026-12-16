@@ -43,3 +43,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 10 | [OpenAI model optimization and fine-tuning guide](https://developers.openai.com/api/docs/guides/model-optimization) | Docs | Free (training is paid) | 1 h | Hosted SFT, DPO and reinforcement fine-tuning. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Fine-tune a small model with Unsloth on a free Colab GPU to answer in a fixed JSON format. |
+| **Core** | Distil a large model into a small one for a narrow task (for example classification of support tickets) and compare cost and accuracy. |
+| **Stretch** | Run DPO on preference pairs you collected and publish the model card with honest evaluations. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I can say why fine-tuning is (or is not) right for a problem
+- [ ] I have fine-tuned a model with LoRA
+- [ ] I compared my tuned model to the base model on a held-out set
+- [ ] I published a model or adapter with a clear model card
+
+---
+
+[⬅ Stage 09: Agents, Tool Use and the Model Context Protocol](09-agents-and-mcp.md) · [🗺️ Roadmap](../README.md) · [Stage 11: Evaluation and Observability ➡](11-evaluation-and-observability.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
