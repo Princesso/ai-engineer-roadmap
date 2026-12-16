@@ -10,6 +10,8 @@ exclude_path = [".github"]
 exclude = [
   # Publisher pages that block automated checkers but work in a browser. Check these by hand.
   "^https://www\\.oreilly\\.com/",
+  # OWASP GenAI pages return 403 to browser user agents but load fine in a browser.
+  "^https://genai\\.owasp\\.org/",
   # Placeholder in the contributing guide and stage template.
   "^https://canonical-url",
   "^https://url$",
