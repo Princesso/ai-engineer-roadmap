@@ -26,3 +26,25 @@ By the end of this stage you should be able to:
 | **Web services** | HTTP, REST, JSON, FastAPI, background tasks, streaming responses |
 | **Data** | NumPy arrays and broadcasting, pandas DataFrames, reading CSV/JSON/Parquet |
 | **Shipping** | Docker images, docker compose, basic CI with GitHub Actions |
+
+## 📚 Resources
+
+Free resources come first. Paid ones are marked; many have free audit options or companion material. Time estimates are rough guides for a focused learner.
+
+| # | Resource | Type | Cost | Time | Why it is here |
+|---|---|---|---|---|---|
+| 1 | [The Python Tutorial (official)](https://docs.python.org/3/tutorial/) | Docs | Free | 10 h | The canonical walkthrough of the language, straight from the source. |
+| 2 | [CS50's Introduction to Programming with Python (Harvard)](https://cs50.harvard.edu/python/) | Course | Free | 30 h | Rigorous, beginner-friendly lectures with graded problem sets. |
+| 3 | [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) | Book | Free online | 20 h | Practical scripting: files, web, spreadsheets. Great first projects. |
+| 4 | [The Missing Semester of Your CS Education (MIT)](https://missing.csail.mit.edu/) | Course | Free | 12 h | Shell, editors, git, debugging and tooling that school never teaches. |
+| 5 | [Pro Git](https://git-scm.com/book/en/v2) | Book | Free | 8 h | Everything about git, from basics to internals. |
+| 6 | [GitHub Skills](https://skills.github.com/) | Interactive | Free | 4 h | Hands-on GitHub exercises inside real repositories. |
+| 7 | [uv documentation](https://docs.astral.sh/uv/) | Docs | Free | 1 h | The modern, fast Python package and project manager. |
+| 8 | [pytest: Get Started](https://docs.pytest.org/en/stable/getting-started.html) | Docs | Free | 2 h | Testing is what separates demos from products. |
+| 9 | [FastAPI Tutorial - User Guide](https://fastapi.tiangolo.com/tutorial/) | Docs | Free | 8 h | The de facto way to serve Python AI backends. |
+| 10 | [Docker: Get started](https://docs.docker.com/get-started/) | Docs | Free | 4 h | Containers are how your AI services will ship. |
+| 11 | [NumPy: the absolute basics for beginners](https://numpy.org/doc/stable/user/absolute_beginners.html) | Docs | Free | 3 h | Arrays are the language of ML. |
+| 12 | [pandas: 10 minutes to pandas](https://pandas.pydata.org/docs/user_guide/10min.html) | Docs | Free | 2 h | Tabular data wrangling, fast. |
+| 13 | [Real Python](https://realpython.com/) | Tutorials | Freemium | Ongoing | Deep, well-edited tutorials on almost every Python topic. |
+
+**Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
