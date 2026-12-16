@@ -46,3 +46,28 @@ Free resources come first. Paid ones are marked; many have free audit options or
 | 12 | [OpenTelemetry semantic conventions for generative AI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) | Spec | Free | 1 h | The emerging standard for tracing LLM calls. |
 
 **Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
+
+## 🛠️ Hands-on projects
+
+Build at least the **Core** project before moving on. Put each one in a public repository with a README explaining what you built and what you learned.
+
+| Level | Project |
+|---|---|
+| **Starter** | Add promptfoo or DeepEval tests to your Stage 07 app and run them in GitHub Actions. |
+| **Core** | Instrument your RAG app with Langfuse or Phoenix, review 100 traces, and fix the top three failure modes. |
+| **Stretch** | Build and validate an LLM-as-judge against your own human labels and report agreement. |
+
+## ✅ Checklist
+
+Tick these off (fork this repo and edit the file, or copy them into your own notes):
+
+- [ ] I look at real outputs every week
+- [ ] Every important prompt has automated tests in CI
+- [ ] I can trace a bad answer back to the step that caused it
+- [ ] I validated my LLM judge against human labels
+
+---
+
+[⬅ Stage 10: Fine-Tuning and Model Adaptation](10-fine-tuning.md) · [🗺️ Roadmap](../README.md) · [Stage 12: LLMOps: Deployment, Inference and Cost ➡](12-llmops-and-deployment.md)
+
+Found a broken link or know a better resource? [Open an issue](https://github.com/Princesso/ai-engineer-roadmap/issues/new/choose) or read the [contributing guide](../CONTRIBUTING.md).
