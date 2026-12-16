@@ -24,3 +24,20 @@ By the end of this stage you should be able to:
 | **Workflow** | train/validation/test splits, cross-validation, pipelines, feature engineering |
 | **Evaluation** | confusion matrix, precision/recall trade-offs, calibration, baselines |
 | **Pitfalls** | data leakage, class imbalance, distribution shift, overfitting |
+
+## 📚 Resources
+
+Free resources come first. Paid ones are marked; many have free audit options or companion material. Time estimates are rough guides for a focused learner.
+
+| # | Resource | Type | Cost | Time | Why it is here |
+|---|---|---|---|---|---|
+| 1 | [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course) | Course | Free | 15 h | Fast, practical and refreshed in 2024 with LLM modules. |
+| 2 | [Kaggle Learn](https://www.kaggle.com/learn) | Interactive | Free | 15 h | Bite-sized notebooks: intro ML, feature engineering, validation. |
+| 3 | [scikit-learn: Getting Started and User Guide](https://scikit-learn.org/stable/getting_started.html) | Docs | Free | 6 h | The classic ML toolkit; its user guide doubles as a textbook. |
+| 4 | [An Introduction to Statistical Learning (with Python)](https://www.statlearning.com/) | Book | Free PDF | 40 h | Gentle, rigorous statistical learning with Python labs. |
+| 5 | [Hands-On ML notebooks (ageron/handson-mlp)](https://github.com/ageron/handson-mlp) | Repo | Free | Ongoing | Free Jupyter notebooks accompanying the latest Hands-On Machine Learning edition. |
+| 6 | [Rules of Machine Learning (Google)](https://developers.google.com/machine-learning/guides/rules-of-ml) | Guide | Free | 2 h | Hard-won engineering lessons for ML in production. |
+| 7 | [Machine Learning Specialization (Andrew Ng)](https://www.coursera.org/specializations/machine-learning-introduction) | Course | Paid (audit free) | 60 h | The most popular ML introduction, updated with Python labs. |
+| 8 | [Hands-On Machine Learning with Scikit-Learn and PyTorch (Géron)](https://www.oreilly.com/library/view/hands-on-machine-learning/9798341607972/) | Book | Paid | 60 h | Code-first bestseller covering classic ML through deep learning. |
+
+**Suggested order:** work through the first two or three resources in the table, then dip into the rest as reference material while you build the projects below.
