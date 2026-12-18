@@ -113,6 +113,7 @@ This roadmap is meant to be kept alive by the community. You can help by:
 
 - **Suggesting a resource** with the [suggest a resource](https://github.com/Princesso/ai-engineer-roadmap/issues/new?template=suggest-resource.yml) issue form.
 - **Reporting a broken or outdated link** with the [broken link](https://github.com/Princesso/ai-engineer-roadmap/issues/new?template=broken-link.yml) form.
+- **Start with a small contribution** by browsing the [good first issues](https://github.com/Princesso/ai-engineer-roadmap/labels/good%20first%20issue).
 - **Opening a pull request** that improves a stage, swaps a weaker resource for a better one, or adds a project idea.
 - **Translating** a stage, or sharing your finished projects in the Discussions.
 
