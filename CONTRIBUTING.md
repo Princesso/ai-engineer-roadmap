@@ -65,7 +65,7 @@ Every stage follows the same structure (see [`docs/STAGE_TEMPLATE.md`](docs/STAG
 
 A GitHub Actions workflow ([`.github/workflows/link-check.yml`](.github/workflows/link-check.yml)) checks every link on each pull request and once a week. If the weekly run finds a broken link it opens an issue, which is a great first contribution to pick up.
 
-Some publishers (for example O'Reilly) block automated checkers even though the pages work in a browser. Those domains are listed in [`lychee.toml`](lychee.toml); please check them by hand.
+Some sites (for example O'Reilly, DeepLearning.AI, LangChain Academy and OWASP GenAI) block automated checkers even though the pages work in a browser. Those domains are listed in [`lychee.toml`](lychee.toml); please check them by hand.
 
 ## Code of conduct
 
