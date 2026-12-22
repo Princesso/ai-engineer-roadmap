@@ -12,6 +12,9 @@ exclude = [
   "^https://www\\.oreilly\\.com/",
   # OWASP GenAI pages return 403 to browser user agents but load fine in a browser.
   "^https://genai\\.owasp\\.org/",
+  # DeepLearning.AI and LangChain Academy return 403 to GitHub Actions runners but load fine in a browser.
+  "^https://www\\.deeplearning\\.ai/",
+  "^https://academy\\.langchain\\.com/",
   # Placeholder in the contributing guide and stage template.
   "^https://canonical-url",
   "^https://url$",
