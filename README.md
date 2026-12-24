@@ -107,6 +107,23 @@ Across all stages, the estimates add up to roughly **510-850 hours** of focused 
 | **Cost** | **Free**, **Free tier** / **Freemium** (useful without paying), **Paid (audit free)** (content free to audit, certificate paid) or **Paid** |
 | **Time** | Rough time for a focused learner to get the value out of it. "Ongoing" means a reference or community you keep coming back to |
 
+## 🎓 Free Certifications
+
+Want something verifiable to show for your learning? The [free certifications guide](docs/free-certifications.md) lists certifications, digital badges and applied credentials that are free to earn, grouped by track and mapped to the stages. A few highlights:
+
+| Certification / Course | Provider | Credential Type | Best for |
+|---|---|---|---|
+| [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) | Hugging Face | Free certificate | Stage 09: agents and tool use |
+| [Model Context Protocol (MCP) Course](https://huggingface.co/learn/mcp-course/unit0/introduction) | Hugging Face | Free certificate | Stage 09: building MCP servers and clients |
+| [Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning) | Kaggle Learn | Free certificate | Stage 03: machine learning fundamentals |
+| [Deep Learning Fundamentals](https://cognitiveclass.ai/courses/introduction-deep-learning) | IBM Cognitive Class | Free certificate | Stage 04: deep learning and neural networks |
+| [IBM SkillsBuild AI and generative AI credentials](https://skillsbuild.org/digital-credentials) | IBM SkillsBuild | Free digital badges | Stages 05 to 09: generative AI, RAG and agents |
+| [Introduction to Large Language Models](https://www.skills.google/course_templates/539) | Google Skills | Free digital badge | Stage 05: LLM fundamentals |
+| [Integrate MCP tools with agents in Microsoft Foundry](https://learn.microsoft.com/en-us/credentials/applied-skills/integrate-model-context-protocol-tools-with-agents-in-microsoft-foundry/) | Microsoft Applied Skills | Free applied credential | Stage 09: MCP and agents on Azure |
+| [Ethics of AI](https://ethics-of-ai.mooc.fi/) | University of Helsinki | Free certificate | Stage 13: responsible AI |
+
+Certificates help most when they sit next to projects you have built and evaluated. See [how to pair free certificates with projects](docs/free-certifications.md#-making-free-certificates-count-with-hiring-managers).
+
 ## 🤝 Contributing
 
 This roadmap is meant to be kept alive by the community. You can help by:
